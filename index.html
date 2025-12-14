@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Surveillance Hub — Login</title>
+
+ 
+  <link rel="stylesheet" href="style/login.css" />
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="root">
+    <div class="card">
+      <div class="brand">
+        <div class="logo">SH</div>
+        <h1>Surveillance Hub</h1>
+        <p class="tag">Secure public CCTV access — demo</p>
+      </div>
+
+     
+      <form id="loginForm" novalidate>
+        <label for="aadhaar">Aadhaar Number</label>
+        <input
+          id="aadhaar"
+          name="aadhaar"
+          inputmode="numeric"
+          pattern="\d{12}"
+          maxlength="12"
+          placeholder="Enter 12-digit Aadhaar"
+          autocomplete="off"
+          required
+        />
+
+        <label for="otp">One-Time Password (OTP)</label>
+        <div class="otp-row">
+          <input
+            id="otp"
+            name="otp"
+            inputmode="numeric"
+            pattern="\d{6}"
+            maxlength="6"
+            placeholder="6-digit OTP"
+            required
+          />
+          <button type="button" id="sendOtp" class="btn-outline">Send OTP</button>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Login</button>
+        </div>
+
+        <p class="notice">This is a frontend-only demo. No Aadhaar data is sent anywhere.</p>
+      </form>
+    </div>
+
+    <div class="illustration" aria-hidden="true">
+     
+      <div class="cam-grid">
+        <div class="cam"></div>
+        <div class="cam"></div>
+        <div class="cam"></div>
+        <div class="cam"></div>
+      </div>
+    </div>
+  </main>
+
+ 
+  <script src="js/login.js" defer></script>
+</body>
+</html>

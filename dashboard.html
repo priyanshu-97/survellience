@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surveillance Hub | Dashboard</title>
+  <link rel="stylesheet" href="style/dashboard.css" />
+</head>
+<body>
+ 
+  <header class="topbar">
+    <h1 class="logo">Surveillance Hub</h1>
+    <nav class="nav-links">
+      <button data-section="home" class="active">Home</button>
+      <button data-section="live">Live Streams</button>
+      <button data-section="recordings">Recordings</button>
+      <button data-section="about">About</button>
+      <button data-section="contact">Contact</button>
+    </nav>
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+  </header>
+
+ 
+  <main class="main-content">
+    
+
+<section id="homeSection" class="content-section active" aria-labelledby="homeHeading">
+  <div class="hero no-image">
+  <div class="hero-content">
+    <h1 id="homeHeading">Welcome to <span>Surveillance Hub</span></h1>
+    <p class="intro">
+      Surveillance Hub is a citizen-focused initiative integrating CCTV networks authorized by the
+      <strong>Government of Delhi</strong> and voluntary private contributors. Our mission is to enhance
+      transparency, safety, and public security through responsibly managed surveillance access.
+    </p>
+
+    <div class="policy-box">
+      <h3>How Access Works</h3>
+      <ul>
+        <li>🔐 Aadhaar-based authentication for every user.</li>
+        <li>⏳ Time-limited access — session expires automatically.</li>
+        <li>📜 All activity logged & auditable to prevent misuse.</li>
+        <li>🎥 Only verified government and private cameras listed.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+ 
+  <div class="stats-area">
+    <h2 class="section-heading">Empowering Safe Public Surveillance</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <i class="fas fa-video"></i>
+        <h3>120+</h3>
+        <p>Public Cameras Linked</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-user-shield"></i>
+        <h3>4,000+</h3>
+        <p>Verified Citizens</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-lock"></i>
+        <h3>256-bit</h3>
+        <p>Data Encryption</p>
+      </div>
+    </div>
+
+    <h2 class="section-heading">Live Public Feeds</h2>
+   <div class="camera-grid" id="cameraGrid" aria-live="polite" aria-label="Live camera grid">
+  <div class="camera-card">
+    <video src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" autoplay muted loop></video>
+    <p>Connaught Place</p>
+  </div>
+  <div class="camera-card">
+    <video src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4" autoplay muted loop></video>
+    <p>India Gate</p>
+  </div>
+  <div class="camera-card">
+    <video src="https://samplelib.com/lib/preview/mp4/sample-15s.mp4" autoplay muted loop></video>
+    <p>Outer Ring Road</p>
+  </div>
+  <div class="camera-card">
+    <video src="https://samplelib.com/lib/preview/mp4/sample-20s.mp4" autoplay muted loop></video>
+    <p>South Delhi Market</p>
+  </div>
+</div>
+
+  </div>
+</section>
+
+
+
+<section id="streamsSection" class="content-section" aria-labelledby="streamsHeading">
+  <h2 id="streamsHeading" class="section-heading">Live Public Streams</h2>
+  <p class="section-subtext">
+    Explore live CCTV-style feeds from various public areas — showcasing how real-time surveillance
+    can help improve public safety and transparency in urban areas. These are sample demonstration
+    feeds for testing the Surveillance Hub interface.
+  </p>
+
+  <div class="stream-grid">
+    <div class="stream-card">
+      <video src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" autoplay muted loop></video>
+      <h3>Connaught Place, Delhi</h3>
+      <p>Simulated public traffic feed.</p>
+    </div>
+
+    <div class="stream-card">
+      <video src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4" autoplay muted loop></video>
+      <h3>India Gate View</h3>
+      <p>Sample feed showing tourist activity.</p>
+    </div>
+
+    <div class="stream-card">
+      <video src="https://samplelib.com/lib/preview/mp4/sample-15s.mp4" autoplay muted loop></video>
+      <h3>Outer Ring Road</h3>
+      <p>Simulated traffic intersection camera.</p>
+    </div>
+
+    <div class="stream-card">
+      <video src="https://samplelib.com/lib/preview/mp4/sample-20s.mp4" autoplay muted loop></video>
+      <h3>South Delhi Market</h3>
+      <p>Sample marketplace crowd overview.</p>
+    </div>
+
+    <div class="stream-card">
+      <video src="https://samplelib.com/lib/preview/mp4/sample-30s.mp4" autoplay muted loop></video>
+      <h3>Metro Station Entry</h3>
+      <p>Live access demonstration feed.</p>
+    </div>
+
+    <div class="stream-card">
+      <video src="https://samplelib.com/lib/preview/mp4/sample-7s.mp4" autoplay muted loop></video>
+      <h3>Public Square Zone</h3>
+      <p>Testing multi-camera integration.</p>
+    </div>
+  </div>
+</section>
+
+
+   
+    <section id="recordingsSection" class="content-section">
+      <h2>Public Recordings</h2>
+      <p>
+        Access short-term public CCTV recordings stored for transparency and evidence review. 
+        These clips are securely archived with government verification.
+      </p>
+      <div class="recordings-container">
+        <video controls>
+          <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4" />
+        </video>
+        <video controls>
+          <source src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+ 
+    <section id="aboutSection" class="content-section">
+      <h2>About This Project</h2>
+      <p>
+        <strong>Surveillance Hub</strong> is a civic-tech initiative aimed at building a responsible
+        and secure digital surveillance infrastructure for Delhi.
+      </p>
+      <ul>
+        <li>✅ Developed in collaboration with Delhi Government and authorized private CCTV owners.</li>
+        <li>🔒 Aadhaar-based login ensures verified citizen access.</li>
+        <li>⏱️ Temporary viewing sessions protect privacy and prevent misuse.</li>
+        <li>👁️‍🗨️ Every session is tracked by the system for transparency and accountability.</li>
+        <li>🌐 Promotes community safety through controlled public access.</li>
+      </ul>
+      <p>
+        This project has been conceptualized and developed by <strong>Priyanshu Kumar</strong>,
+        envisioning a future where technology, ethics, and security blend to make cities safer and smarter.
+      </p>
+    </section>
+
+
+    <section id="contactSection" class="content-section">
+      <h2>Contact & Support</h2>
+      <p>
+        For queries, collaboration, or reporting misuse, please contact the Surveillance Hub support team.
+      </p>
+      <div class="contact-details">
+        <p>📧 Email: support@surveillancehub.in</p>
+        <p>📞 Helpline: +91 98765 43210</p>
+        <p>🏢 Office: Connaught Place, New Delhi</p>
+      </div>
+      <p class="footer-note">
+        &copy; 2025 Surveillance Hub | Developed by Priyanshu Kumar | In collaboration with Delhi Govt.
+      </p>
+    </section>
+  </main>
+
+ 
+  <div id="logoutModal" class="modal">
+    <div class="modal-content">
+      <p>Are you sure you want to logout?</p>
+      <div class="modal-buttons">
+        <button id="confirmLogout" class="confirm-btn">Yes</button>
+        <button id="cancelLogout" class="cancel-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
